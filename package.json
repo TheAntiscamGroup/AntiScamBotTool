@@ -10,8 +10,8 @@
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "@types/node": "^24.13.3",
-    "slash-create": "^7.0.0",
+    "@types/node": "^24.19.4",
+    "slash-create": "^7.1.0",
     "wrangler": "^4.169.1"
   },
   "dependencies": {
@@ -30,11 +30,7 @@
       "undici": "^6.29.1"
     },
     "eslint": {
-      "minimatch": "^11.0.1",
       "cross-spawn": "^7.1.2"
-    },
-    "typescript-eslint": {
-      "minimatch": "^11.0.1"
     }
   },
   "optionalDependencies": {
