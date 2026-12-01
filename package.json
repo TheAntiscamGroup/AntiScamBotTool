@@ -12,7 +12,7 @@
   "devDependencies": {
     "@types/node": "^24.13.3",
     "slash-create": "^7.0.0",
-    "wrangler": "^4.160.0"
+    "wrangler": "^4.169.1"
   },
   "dependencies": {
     "just-is-empty": "^3.4.1",
@@ -30,7 +30,8 @@
       "undici": "^6.29.1"
     },
     "eslint": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.1",
+      "cross-spawn": "^7.1.2"
     },
     "typescript-eslint": {
       "minimatch": "^11.0.1"
@@ -38,9 +39,9 @@
   },
   "optionalDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.14.0",
+    "eslint": "^10.16.0",
     "globals": "^17.14.0",
     "jiti": "^2.7.0",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.74.0"
   }
 }
